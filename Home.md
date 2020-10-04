@@ -1,3 +1,3 @@
 Welcome to the siggo wiki!
 
-* [Troubleshooting](https://github.com/AsamK/signal-cli/issues/122)
+* [Troubleshooting](https://github.com/derricw/siggo/wiki/Troubleshooting)
